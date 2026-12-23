@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "One source of truth for every AI tool your team uses",
   "homepage": "https://github.com/crucibledx/forge-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/crucibledx/forge-cli/releases/download/v0.9.0/forge-windows-x64.zip",
-      "hash": "80195bf375192a3457a4a0f5df3541a42a8c6e7761503855ddd2fd76c5bec7f9"
+      "url": "https://github.com/crucibledx/forge-cli/releases/download/v0.10.0/forge-windows-x64.zip",
+      "hash": "8dac5e53b76c8b7d13fa90ba11080e97899447918c29d2252a8e6a1f02a918d3"
     }
   },
   "bin": "forge.exe",
